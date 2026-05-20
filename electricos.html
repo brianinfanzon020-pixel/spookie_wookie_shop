@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eléctricos – Sponkie Wookie Shop</title>
+  <style>
+    :root {
+      --amarillo-cl: #f9eac6;
+      --amarillo-osc:#b07d1a;
+      --verde:       #3a6e50;
+      --gris-cl:     #f7f7f7;
+      --gris-txt:    #444;
+      --blanco:      #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, serif;
+      background: var(--gris-cl);
+      color: var(--gris-txt);
+    }
+    .header {
+      background: var(--amarillo-cl);
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 3px solid var(--amarillo-osc);
+    }
+    .logo { font-size: 2.4rem; }
+    .nombre-empresa {
+      font-size: 1.7rem;
+      color: var(--amarillo-osc);
+      margin: 4px 0 2px;
+    }
+    .slogan { font-size: 0.95rem; color: var(--verde); font-style: italic; }
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--blanco);
+      padding: 14px 16px;
+      border-bottom: 2px solid var(--amarillo-cl);
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: var(--amarillo-osc);
+      font-size: 0.85rem;
+      font-weight: bold;
+      gap: 6px;
+      transition: transform 0.2s;
+    }
+    .nav-item:hover { transform: translateY(-3px); }
+    .nav-item img {
+      width: 120px;
+      height: 78px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--amarillo-cl);
+    }
+    .titulo-seccion {
+      text-align: center;
+      padding: 32px 16px 8px;
+      font-size: 1.6rem;
+      color: var(--amarillo-osc);
+    }
+    .subtitulo {
+      text-align: center;
+      color: var(--verde);
+      font-style: italic;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+    .autos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 0 20px 40px;
+    }
+    .auto-card {
+      background: var(--blanco);
+      border: 2px solid var(--amarillo-cl);
+      border-radius: 16px;
+      width: 300px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(176,125,26,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .auto-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(176,125,26,0.2);
+    }
+    .auto-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .auto-info { padding: 16px; }
+    .auto-info h3 {
+      color: var(--amarillo-osc);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .auto-info .precio {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: var(--verde);
+      margin-bottom: 10px;
+    }
+    .specs {
+      list-style: none;
+      font-size: 0.88rem;
+      line-height: 1.8;
+    }
+    .specs li::before { content: " "; }
+    .btn-contacto {
+      display: block;
+      margin: 14px auto 0;
+      padding: 10px 24px;
+      background: var(--amarillo-osc);
+      color: var(--blanco);
+      border: none;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .btn-contacto:hover { background: var(--verde); }
+    footer {
+      background: var(--amarillo-cl);
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: var(--amarillo-osc);
+      border-top: 2px solid var(--amarillo-osc);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo"></div>
+    <h1 class="nombre-empresa">Sponkie Wookie Shop</h1>
+    <p class="slogan">Tu auto soñado, con estilo propio</p>
+  </header>
+  <nav class="navbar">
+    <a href="sedanes.html" class="nav-item">
+      <img src="sedanes.webp" alt="Sedanes"/>
+      <span>Sedanes</span>
+    </a>
+    <a href="suvs.html" class="nav-item">
+      <img src="suvs.webp" alt="SUVs"/>
+      <span>SUVs</span>
+    </a>
+    <a href="deportivos.html" class="nav-item">
+      <img src="deportivos.webp" alt="Deportivos"/>
+      <span>Deportivos</span>
+    </a>
+    <a href="electricos.html" class="nav-item">
+      <img src="electricos.webp" alt="Eléctricos"/>
+      <span>Eléctricos</span>
+    </a>
+  </nav>
+  <h2 class="titulo-seccion"> Eléctricos</h2>
+  <p class="subtitulo">El futuro ya llegó, silencioso y poderoso</p>
+  <div class="autos-grid">
+    <div class="auto-card">
+      <img src="tesla.webp" alt="Tesla Model 3"/>
+      <div class="auto-info">
+        <h3>Tesla Model 3 2024</h3>
+        <p class="precio">$780,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Eléctrico dual</li>
+          <li>Potencia: 358 HP</li>
+          <li>Autonomía: 570 km</li>
+          <li>0–100 km/h: 4.2 seg</li>
+          <li>Carga rápida Supercharger</li>
+          <li>Autopilot incluido</li>
+        </ul>
+       <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+    <div class="auto-card">
+      <img src="byd_ato.webp" alt="BYD Atto 3"/>
+      <div class="auto-info">
+        <h3>BYD Atto 3 2024</h3>
+        <p class="precio">$580,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Eléctrico sincrónico</li>
+          <li>Potencia: 201 HP</li>
+          <li>Autonomía: 480 km</li>
+          <li>Batería: 60.5 kWh LFP</li>
+          <li>Carga rápida DC 80 kW</li>
+          <li>Sistema de sonido inmersivo</li>
+        </ul>
+       <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+    <div class="auto-card">
+      <img src="chevy_volt.webp" alt="Chevrolet Bolt EV"/>
+      <div class="auto-info">
+        <h3>Chevrolet Bolt EV 2024</h3>
+        <p class="precio">$490,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: Eléctrico de inducción</li>
+          <li>Potencia: 200 HP</li>
+          <li>Autonomía: 416 km</li>
+          <li>Batería: 65 kWh</li>
+          <li>Carga rápida 50 kW DC</li>
+          <li>Cámara surround de 360°</li>
+        </ul>
+       <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>sponkie wookie shop</p>
+  </footer>
+</body>
+</html>

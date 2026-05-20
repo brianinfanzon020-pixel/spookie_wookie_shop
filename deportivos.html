@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deportivos – Sponkie Wookie Shop</title>
+  <style>
+    :root {
+      --verde-cl:  #d4f9c6;
+      --verde-osc: #2a6e3f;
+      --verde-med: #3a6e50;
+      --gris-cl:   #f7f7f7;
+      --gris-txt:  #444;
+      --blanco:    #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, serif;
+      background: var(--gris-cl);
+      color: var(--gris-txt);
+    }
+    .header {
+      background: var(--verde-cl);
+      text-align: center;
+      padding: 24px 16px 16px;
+      border-bottom: 3px solid var(--verde-osc);
+    }
+    .logo { font-size: 2.4rem; }
+    .nombre-empresa {
+      font-size: 1.7rem;
+      color: var(--verde-osc);
+      margin: 4px 0 2px;
+    }
+    .slogan { font-size: 0.95rem; color: var(--verde-med); font-style: italic; }
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--blanco);
+      padding: 14px 16px;
+      border-bottom: 2px solid var(--verde-cl);
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: var(--verde-osc);
+      font-size: 0.85rem;
+      font-weight: bold;
+      gap: 6px;
+      transition: transform 0.2s;
+    }
+    .nav-item:hover { transform: translateY(-3px); }
+    .nav-item img {
+      width: 120px;
+      height: 78px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--verde-cl);
+    }
+    .titulo-seccion {
+      text-align: center;
+      padding: 32px 16px 8px;
+      font-size: 1.6rem;
+      color: var(--verde-osc);
+    }
+    .subtitulo {
+      text-align: center;
+      color: var(--verde-med);
+      font-style: italic;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+    .autos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 0 20px 40px;
+    }
+    .auto-card {
+      background: var(--blanco);
+      border: 2px solid var(--verde-cl);
+      border-radius: 16px;
+      width: 300px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(42,110,63,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .auto-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(42,110,63,0.2);
+    }
+    .auto-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .auto-info { padding: 16px; }
+    .auto-info h3 {
+      color: var(--verde-osc);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .auto-info .precio {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: var(--verde-med);
+      margin-bottom: 10px;
+    }
+    .specs {
+      list-style: none;
+      font-size: 0.88rem;
+      line-height: 1.8;
+    }
+    .specs li::before { content: " "; }
+    .btn-contacto {
+      display: block;
+      margin: 14px auto 0;
+      padding: 10px 24px;
+      background: var(--verde-osc);
+      color: var(--blanco);
+      border: none;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .btn-contacto:hover { background: var(--verde-med); }
+    footer {
+      background: var(--verde-cl);
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: var(--verde-osc);
+      border-top: 2px solid var(--verde-osc);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo"></div>
+    <h1 class="nombre-empresa">Sponkie Wookie Shop</h1>
+    <p class="slogan">Tu auto soñado, con estilo propio</p>
+  </header>
+  <nav class="navbar">
+    <a href="sedanes.html" class="nav-item">
+      <img src="sedanes.webp" alt="Sedanes"/>
+      <span>Sedanes</span>
+    </a>
+    <a href="suvs.html" class="nav-item">
+      <img src="suvs.webp" alt="SUVs"/>
+      <span>SUVs</span>
+    </a>
+    <a href="deportivos.html" class="nav-item">
+      <img src="deportivos.webp" alt="Deportivos"/>
+      <span>Deportivos</span>
+    </a>
+    <a href="electricos.html" class="nav-item">
+      <img src="electricos.webp" alt="Eléctricos"/>
+      <span>Eléctricos</span>
+    </a>
+  </nav>
+  <h2 class="titulo-seccion">Deportivos</h2>
+  <p class="subtitulo">Velocidad, adrenalina y diseño que enamora</p>
+  <div class="autos-grid">
+    <div class="auto-card">
+      <img src="mazdamx5.webp" alt="Mazda MX-5"/>
+      <div class="auto-info">
+        <h3>Mazda MX-5 Miata 2024</h3>
+        <p class="precio">$560,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 2.0L 4 cilindros</li>
+          <li>Potencia: 181 HP</li>
+          <li>Transmisión: Manual 6 vel.</li>
+          <li>0–100 km/h: 6.5 seg</li>
+          <li>Techo convertible</li>
+          <li>Dirección asistida eléctrica</li>
+        </ul>
+       <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+    <div class="auto-card">
+      <img src="formustang2023.webp" alt="Ford Mustang"/>
+      <div class="auto-info">
+        <h3>Ford Mustang GT 2023</h3>
+        <p class="precio">$890,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 5.0L V8</li>
+          <li>Potencia: 450 HP</li>
+          <li>Transmisión: Manual 6 vel.</li>
+          <li>0–100 km/h: 4.8 seg</li>
+          <li>Escape activo deportivo</li>
+          <li>Modos de manejo selectables</li>
+        </ul>
+       <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+    <div class="auto-card">
+      <img src="subarubrz.webp" alt="Subaru BRZ"/>
+      <div class="auto-info">
+        <h3>Subaru BRZ 2024</h3>
+        <p class="precio">$620,000 MXN</p>
+        <ul class="specs">
+          <li>Motor: 2.4L bóxer</li>
+          <li>Potencia: 228 HP</li>
+          <li>Transmisión: Manual 6 vel.</li>
+          <li>0–100 km/h: 6.3 seg</li>
+          <li>Centro de gravedad ultra bajo</li>
+          <li>Tracción trasera deportiva</li>
+        </ul>
+        <a href="formulario.html" class="btn-contacto">Solicitar info </a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>sponkie wookie shop</p>
+  </footer>
+</body>
+</html>
